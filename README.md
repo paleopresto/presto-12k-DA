@@ -38,7 +38,7 @@ Two-job pipeline triggered by a push to `query_params.json` or manual dispatch:
 
 ### `visualize.yml` — Visualization
 
-Triggered automatically after a successful `holocene_da.yml` run (or manually). Calls the [presto-viz](https://github.com/DaveEdge1/presto-viz) reusable workflow to generate an interactive visualization and deploys it to GitHub Pages.
+Triggered automatically after a successful `holocene_da.yml` run (or manually). Calls the [presto-viz](https://github.com/paleopresto/presto-viz) reusable workflow to generate an interactive visualization and deploys it to GitHub Pages.
 
 ## How to Use
 
