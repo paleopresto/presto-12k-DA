@@ -9,7 +9,7 @@ This project adapts and builds upon the Holocene paleoclimate data
 assimilation code of Erb et al. (2022). The reconstruction algorithm and
 associated scientific code originate with the upstream authors; the
 modifications below were made to package that code as a reproducible,
-customizable template driven by PReSto.
+customizable template driven by Presto.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
@@ -25,7 +25,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - YAML-based parameterization (`config/user_config.yml`) exposing
   reconstruction settings (time resolution, age range, proxy archives,
   localization radius, etc.) for customization without editing source code.
-- PReSto-driven data query layer (`query_params.json`) that triggers the
+- Presto-driven data query layer (`query_params.json`) that triggers the
   workflow and selects proxy observations from LiPDverse, via either an
   archived compilation (e.g., Temperature 12k) or a filtered map-based query
   using the `lipdGenerator` container.
@@ -46,7 +46,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 - Restructured the upstream code layout to operate as a template repository
-  (config/, scripts/, reference_data/) consumed programmatically by PReSto
+  (config/, scripts/, reference_data/) consumed programmatically by Presto
   rather than run manually.
 - Adapted input/output handling so proxy data and model priors are acquired
   and staged automatically by the workflow instead of being supplied manually.

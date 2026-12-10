@@ -1,4 +1,4 @@
-PReSto Holocene DA Template
+Presto Holocene DA Template
 ===========================
 
 This work is licensed under the GNU General Public License v3.0 (GPL-3.0-only).
@@ -21,7 +21,7 @@ respective authors.
 This template was modified and extended by David Edge, with contributions from
 Nicholas McKay, Michael Erb, Julien Emile-Geay, and Deborah Khider, beginning
 in 2026, to package the reconstruction as a reproducible, customizable template
-driven by PReSto (Paleoclimate Reconstruction Storehouse). A summary of
+driven by Presto (Paleoclimate Reconstruction Storehouse). A summary of
 modifications is maintained in CHANGELOG.md; the complete change record is the
 Git commit history of this repository.
 

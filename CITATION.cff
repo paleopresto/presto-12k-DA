@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
-title: "PReSto Holocene DA Template"
+title: "Presto Holocene DA Template"
 abstract: >-
-  A template repository used by PReSto (Paleoclimate Reconstruction
+  A template repository used by Presto (Paleoclimate Reconstruction
   Storehouse) to reproduce and customize the Holocene temperature
   reconstruction of Erb et al. (2022) via GitHub Actions. The workflow
   acquires proxy observations from LiPDverse, constructs a model prior from
